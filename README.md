@@ -52,9 +52,9 @@ With thanks to Claude Haiku 5.5, whose review notes on the earlier draft cleared
 
 ## Series
 
-- **Book One**: [Ecliptix](https://github.com/TimelessP/ecliptix-book-one)
-- **Book Two**: [Ecliptix - The Shape of Now](https://github.com/TimelessP/ecliptix-book-two)
-- **Book Three**: [Ecliptix - Same Number Twice](https://github.com/TimelessP/ecliptix-book-three)
+- **Book One** — [Ecliptix](https://github.com/TimelessP/ecliptix-book-one)
+- **Book Two** — [Ecliptix - The Shape of Now](https://github.com/TimelessP/ecliptix-book-two)
+- **Book Three** — [Ecliptix - Same Number Twice](https://github.com/TimelessP/ecliptix-book-three)
 
 ## License
 
