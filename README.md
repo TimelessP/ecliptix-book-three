@@ -1,3 +1,5 @@
+![Ecliptix Book Three cover: dawn over the strait from the lounge, the live traffic map on the table](ecliptix-book-three-landscape.jpeg)
+
 # Ecliptix — Same Number Twice
 
 **Book Three**
@@ -34,6 +36,13 @@ Eight chapters, about 21,000 words.
 ## World reference
 
 [`Ecliptix_Canon_v3.md`](./Ecliptix_Canon_v3.md) is the canon document as it stands after Book Three: the physics, capabilities and limits, the shape of the central relationship, the Hardware Root and the theatre around it, and the state of the world at the end of the book. It contains spoilers for all three books. It mentions a few internal working-note names, such as `Ecliptix_B3v2_Chapter_1..8`; those are where the series' drafts are kept, and they map to the chapter files here.
+
+## Cover
+
+- [`ecliptix-book-three-landscape.jpeg`](./ecliptix-book-three-landscape.jpeg): landscape, 16:9
+- [`ecliptix-book-three-portrait.jpeg`](./ecliptix-book-three-portrait.jpeg): portrait, 2:3
+
+Both were generated with Gemini from the prompt in [`cover-image prompt.md`](./cover-image%20prompt.md).
 
 ## About this edition
 
