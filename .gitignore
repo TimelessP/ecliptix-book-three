@@ -13,11 +13,7 @@ desktop.ini
 # Claude Code local settings
 .claude/settings.local.json
 
-# Build / export artefacts
-*.pdf
-*.epub
-*.docx
-*.zip
+# Build intermediates (the published PDF and EPUB are committed)
 build/
 dist/
 

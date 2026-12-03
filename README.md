@@ -8,6 +8,10 @@
 
 ---
 
+*For every cryptographer who has ever stood up to very powerful people, and lost a lifetime's work, a career, or everything.*
+
+---
+
 ## What is this
 
 The third volume in the Ecliptix series.
@@ -22,6 +26,8 @@ Eight chapters, about 21,000 words.
 
 ## Read the book
 
+- [`Ecliptix_Book_Three.pdf`](./Ecliptix_Book_Three.pdf): formatted for print and reading, A4
+- [`Ecliptix_Book_Three.epub`](./Ecliptix_Book_Three.epub): for e-readers
 - [`FULL_MANUSCRIPT.md`](./FULL_MANUSCRIPT.md): the full text in one file
 - Chapter by chapter:
   1. [Ghost Boards](./chapter_01.md)
@@ -32,6 +38,8 @@ Eight chapters, about 21,000 words.
   6. [Provenance](./chapter_06.md)
   7. [What It Costs](./chapter_07.md)
   8. [Ceremony](./chapter_08.md)
+
+The PDF and EPUB are generated from the chapter files by [`tools/build_book.py`](./tools/build_book.py) (`python3 tools/build_book.py`; needs Python-Markdown and Chromium, plus qpdf for the PDF's metadata), so all formats stay in sync.
 
 ## World reference
 

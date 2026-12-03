@@ -8,6 +8,10 @@
 
 ---
 
+*For every cryptographer who has ever stood up to very powerful people, and lost a lifetime's work, a career, or everything.*
+
+---
+
 ## Contents
 
 1. Ghost Boards
